@@ -2,17 +2,18 @@
 
 # TaskFlow
 
-A modern Kanban task-management dashboard for organizing work, projects, and productivity.
+A browser-based Kanban board for organizing tasks by status.
 
-> Organize your work. Track your progress. Flow through your tasks.
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+<sub>HTML · Tailwind CSS · Vanilla JavaScript</sub>
 
 </div>
 
----
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| Try it | Open the [live board](https://kanaban-board-blush.vercel.app). |
+| Explore | Use the Pending, Doing, and Done views to follow tasks through the board. |
 
 ## Preview
 
